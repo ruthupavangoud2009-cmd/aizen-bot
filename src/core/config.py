@@ -3,11 +3,11 @@ from __future__ import annotations
 import os
 from dataclasses import dataclass
 from pathlib import Path
-# Load .env file from project root with override=True
+# Load .env without overriding hosting-provider environment variables
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 try:
     from dotenv import load_dotenv
-    load_dotenv(dotenv_path=BASE_DIR / ".env", override=True)
+    load_dotenv(dotenv_path=BASE_DIR / ".env", override=False)
 except ImportError:
     pass
 
