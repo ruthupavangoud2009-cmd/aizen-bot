@@ -17,7 +17,7 @@ try:
     _root_dir = Path(__file__).resolve().parent.parent
     _env_path = _root_dir / ".env"
     if _env_path.is_file():
-        load_dotenv(dotenv_path=_env_path, override=True)
+        load_dotenv(dotenv_path=_env_path, override=False)
 except ImportError:
     pass
 
