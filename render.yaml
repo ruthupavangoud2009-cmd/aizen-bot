@@ -26,7 +26,7 @@ services:
       - key: LAVALINK_AUTO_DISCOVER
         value: "false"
       - key: LAVALINK_HOST
-        value: "results-helen-definitions-right.trycloudflare.com"
+        value: "crossword-hired-fort-differential.trycloudflare.com"
       - key: LAVALINK_PORT
         value: "443"
       - key: LAVALINK_SECURE
@@ -36,9 +36,9 @@ services:
       - key: LAVALINK_PASSWORD
         value: "foryouallniggos/kyokatools"
       - key: LAVALINK_URL
-        value: "https://results-helen-definitions-right.trycloudflare.com"
+        value: "https://crossword-hired-fort-differential.trycloudflare.com"
       - key: LAVALINK_URI
-        value: "https://results-helen-definitions-right.trycloudflare.com:443"
+        value: "https://crossword-hired-fort-differential.trycloudflare.com:443"
       - key: LAVALINK_FALLBACK_URIS
         value: ""
       # Spotify Resolution Credentials

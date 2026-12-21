@@ -27,10 +27,10 @@ COPY . /app/
 RUN chmod +x /app/build.sh 2>/dev/null || true
 
 # Default environment configuration for Lavalink v4 node
-ENV LAVALINK_HOST="results-helen-definitions-right.trycloudflare.com" \
+ENV LAVALINK_HOST="crossword-hired-fort-differential.trycloudflare.com" \
     LAVALINK_PORT="443" \
-    LAVALINK_URL="https://results-helen-definitions-right.trycloudflare.com" \
-    LAVALINK_URI="https://results-helen-definitions-right.trycloudflare.com:443" \
+    LAVALINK_URL="https://crossword-hired-fort-differential.trycloudflare.com" \
+    LAVALINK_URI="https://crossword-hired-fort-differential.trycloudflare.com:443" \
     LAVALINK_PASSWORD="foryouallniggos/kyokatools" \
     LAVALINK_SECURE="true" \
     LAVALINK_IDENTIFIER="kyoka-lavalink-v4" \

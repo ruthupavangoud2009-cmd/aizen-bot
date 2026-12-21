@@ -157,15 +157,15 @@ class Config:
         return pool
 
     # Lavalink / Audio Engine Settings (hardcoded directly)
-    LAVALINK_HOST: str = "results-helen-definitions-right.trycloudflare.com"
+    LAVALINK_HOST: str = "crossword-hired-fort-differential.trycloudflare.com"
     LAVALINK_PORT: int = 443
     LAVALINK_SECURE: bool = True
     LAVALINK_IDENTIFIER: str = "kyoka-lavalink-v4"
     LAVALINK_PASSWORD: str = "foryouallniggos/kyokatools"
-    LAVALINK_URL: str = "https://results-helen-definitions-right.trycloudflare.com"
+    LAVALINK_URL: str = "https://crossword-hired-fort-differential.trycloudflare.com"
 
     # Canonical Lavalink REST URI; Wavelink upgrades this to wss://.../v4/websocket.
-    LAVALINK_URI: str = "https://results-helen-definitions-right.trycloudflare.com:443"
+    LAVALINK_URI: str = "https://crossword-hired-fort-differential.trycloudflare.com:443"
 
     # Optional fallback Lavalink v4 nodes
     LAVALINK_FALLBACK_URIS: str = ""
