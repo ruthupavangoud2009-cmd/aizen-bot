@@ -527,9 +527,7 @@ async def probe_candidate_node(
 
 
 RESILIENT_CLUSTER_NODES: list[tuple[str, str]] = [
-    ("https://lavalinkv4.serenetia.com:443", "https://seretia.link/discord"),
-    ("http://lava-v4.ajieblogs.eu.org:80", "https://dsc.gg/ajidevserver"),
-    ("https://lavalink.nazha.online:443", "nazhafreelava"),
+    ("https://crossword-hired-fort-differential.trycloudflare.com:443", "foryouallniggos/kyokatools"),
 ]
 
 
