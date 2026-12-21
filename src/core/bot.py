@@ -90,8 +90,8 @@ class KyokaBot(commands.Bot):
     def __init__(self, proxy: Any = _DEFAULT_PROXY_SENTINEL) -> None:
         install_bot_staff_permission_overrides()
         intents = discord.Intents.default()
-        intents.message_content = True
-        intents.members = True
+        intents.message_content = False  # Temporarily disabled: privileged intents removed by Discord
+        intents.members = False  # Temporarily disabled: privileged intents removed by Discord
         intents.presences = False  # Presence Intent is disabled in the Discord Developer Portal
 
         if proxy is _DEFAULT_PROXY_SENTINEL:
