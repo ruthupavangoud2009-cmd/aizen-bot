@@ -26,12 +26,15 @@ COPY . /app/
 # Make scripts executable
 RUN chmod +x /app/build.sh 2>/dev/null || true
 
-# Default environment configuration for public Lavalink v4 cluster
-ENV LAVALINK_URI="https://lavalinkv4.serenetia.com:443" \
-    LAVALINK_PASSWORD="https://seretia.link/discord" \
+# Default environment configuration for Lavalink v4 node
+ENV LAVALINK_HOST="results-helen-definitions-right.trycloudflare.com" \
+    LAVALINK_PORT="443" \
+    LAVALINK_URL="https://results-helen-definitions-right.trycloudflare.com" \
+    LAVALINK_URI="https://results-helen-definitions-right.trycloudflare.com:443" \
+    LAVALINK_PASSWORD="foryouallniggos/kyokatools" \
     LAVALINK_SECURE="true" \
     LAVALINK_IDENTIFIER="kyoka-lavalink-v4" \
-    LAVALINK_FALLBACK_URIS="http://lava-v4.ajieblogs.eu.org:80|https://dsc.gg/ajidevserver,https://lavalink.nazha.online:443|nazhafreelava" \
+    LAVALINK_FALLBACK_URIS="" \
     PORT=10000 \
     PYTHONUNBUFFERED=1
 

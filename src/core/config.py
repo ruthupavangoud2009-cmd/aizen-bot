@@ -156,28 +156,19 @@ class Config:
         # explicitly in the hosting environment when a trusted proxy is required.
         return pool
 
-    # Lavalink / Audio Engine Settings (Resilient Public Lavalink v4 Cluster)
-    LAVALINK_HOST: str = os.getenv("LAVALINK_HOST", "lavalinkv4.serenetia.com")
-    LAVALINK_PORT: int = int(os.getenv("LAVALINK_PORT", "443"))
-    LAVALINK_SECURE: bool = os.getenv("LAVALINK_SECURE", "true").lower() in ("true", "1", "yes")
-    LAVALINK_IDENTIFIER: str = os.getenv("LAVALINK_IDENTIFIER", "kyoka-lavalink-v4")
-    LAVALINK_PASSWORD: str = (
-        os.getenv("LAVALINK_PASSWORD")
-        or os.getenv("LAVALINK_SERVER_PASSWORD")
-        or "https://seretia.link/discord"
-    ).strip()
+    # Lavalink / Audio Engine Settings (hardcoded directly)
+    LAVALINK_HOST: str = "results-helen-definitions-right.trycloudflare.com"
+    LAVALINK_PORT: int = 443
+    LAVALINK_SECURE: bool = True
+    LAVALINK_IDENTIFIER: str = "kyoka-lavalink-v4"
+    LAVALINK_PASSWORD: str = "foryouallniggos/kyokatools"
+    LAVALINK_URL: str = "https://results-helen-definitions-right.trycloudflare.com"
 
-    # Canonical Lavalink REST URI; Wavelink upgrades this to ws://.../v4/websocket.
-    LAVALINK_URI: str = os.getenv(
-        "LAVALINK_URI",
-        f"{'https' if os.getenv('LAVALINK_SECURE', 'true').lower() in ('true', '1', 'yes') else 'http'}://{os.getenv('LAVALINK_HOST', 'lavalinkv4.serenetia.com')}:{os.getenv('LAVALINK_PORT', '443')}"
-    )
+    # Canonical Lavalink REST URI; Wavelink upgrades this to wss://.../v4/websocket.
+    LAVALINK_URI: str = "https://results-helen-definitions-right.trycloudflare.com:443"
 
-    # Resilient public Lavalink v4 fallback nodes
-    LAVALINK_FALLBACK_URIS: str = os.getenv(
-        "LAVALINK_FALLBACK_URIS",
-        "http://lava-v4.ajieblogs.eu.org:80|https://dsc.gg/ajidevserver,https://lavalink.nazha.online:443|nazhafreelava"
-    )
+    # Optional fallback Lavalink v4 nodes
+    LAVALINK_FALLBACK_URIS: str = ""
     LAVALINK_AUTO_DISCOVER: bool = False
     LAVALINK_PUBLIC_LIST_URL: str = os.getenv("LAVALINK_PUBLIC_LIST_URL", "")
 

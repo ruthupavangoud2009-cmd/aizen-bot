@@ -22,19 +22,25 @@ services:
         value: "+"
       - key: SYNC_COMMANDS_ON_STARTUP
         value: "false"
-      # Public Lavalink V4 Cluster Settings (Ultra-lean ~70MB container)
+      # Lavalink V4 Node Settings
       - key: LAVALINK_AUTO_DISCOVER
         value: "false"
+      - key: LAVALINK_HOST
+        value: "results-helen-definitions-right.trycloudflare.com"
+      - key: LAVALINK_PORT
+        value: "443"
       - key: LAVALINK_SECURE
         value: "true"
       - key: LAVALINK_IDENTIFIER
         value: "kyoka-lavalink-v4"
       - key: LAVALINK_PASSWORD
-        value: "https://seretia.link/discord"
+        value: "foryouallniggos/kyokatools"
+      - key: LAVALINK_URL
+        value: "https://results-helen-definitions-right.trycloudflare.com"
       - key: LAVALINK_URI
-        value: "https://lavalinkv4.serenetia.com:443"
+        value: "https://results-helen-definitions-right.trycloudflare.com:443"
       - key: LAVALINK_FALLBACK_URIS
-        value: "http://lava-v4.ajieblogs.eu.org:80|https://dsc.gg/ajidevserver,https://lavalink.nazha.online:443|nazhafreelava"
+        value: ""
       # Spotify Resolution Credentials
       - key: SPOTIFY_CLIENT_ID
         sync: false
